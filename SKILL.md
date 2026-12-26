@@ -1,6 +1,9 @@
 ---
 name: app-founder-carousel
 description: App-founder carousel system — turn one product idea, feature, or build-in-public update into a swipe carousel that earns saves, shares, and signups. Hook/problem/agitation/solution/proof/CTA structure, 3 named hook formulas before writing, angle variation, caption rules, posting cadence and metrics. Use for launch carousels, swipe posts and founder distribution. Approval-gated: nothing posts without the user's yes on exact slides + caption.
+license: MIT
+author: Huzaifa Imran (github.com/huzicuvas)
+version: 1.1.0
 ---
 
 # App-Founder Carousel
